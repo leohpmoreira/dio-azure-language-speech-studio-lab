@@ -1,0 +1,432 @@
+[
+    {
+        "Id": "f6bbdc05d53743a78901c6e66aa66735",
+        "RecognitionStatus": "Success",
+        "Offset": 7200000,
+        "Duration": 58800000,
+        "Channel": 0,
+        "DisplayText": "I'll talk for a few seconds so you can recognize my voice in the future.",
+        "NBest": [
+            {
+                "Confidence": 0.8536547,
+                "Lexical": "i'll talk for a few seconds so you can recognize my voice in the future",
+                "ITN": "i'll talk for a few seconds so you can recognize my voice in the future",
+                "MaskedITN": "i'll talk for a few seconds so you can recognize my voice in the future",
+                "Display": "I'll talk for a few seconds so you can recognize my voice in the future.",
+                "Words": [
+                    {
+                        "Word": "i'll",
+                        "Offset": 7200000,
+                        "Duration": 4800000
+                    },
+                    {
+                        "Word": "talk",
+                        "Offset": 12000000,
+                        "Duration": 4400000
+                    },
+                    {
+                        "Word": "for",
+                        "Offset": 16400000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 19600000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "few",
+                        "Offset": 20000000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "seconds",
+                        "Offset": 23200000,
+                        "Duration": 8400000
+                    },
+                    {
+                        "Word": "so",
+                        "Offset": 32400000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 35600000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "can",
+                        "Offset": 37600000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "recognize",
+                        "Offset": 40000000,
+                        "Duration": 8000000
+                    },
+                    {
+                        "Word": "my",
+                        "Offset": 48000000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "voice",
+                        "Offset": 51200000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 54800000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 57200000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "future",
+                        "Offset": 58400000,
+                        "Duration": 7600000
+                    }
+                ]
+            },
+            {
+                "Confidence": 0.7926321,
+                "Lexical": "i'll talk for a few seconds so you can recognise my voice in the future",
+                "ITN": "i'll talk for a few seconds so you can recognise my voice in the future",
+                "MaskedITN": "i'll talk for a few seconds so you can recognise my voice in the future",
+                "Display": "i'll talk for a few seconds so you can recognise my voice in the future",
+                "Words": [
+                    {
+                        "Word": "i'll",
+                        "Offset": 7200000,
+                        "Duration": 4800000
+                    },
+                    {
+                        "Word": "talk",
+                        "Offset": 12000000,
+                        "Duration": 4400000
+                    },
+                    {
+                        "Word": "for",
+                        "Offset": 16400000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 19600000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "few",
+                        "Offset": 20000000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "seconds",
+                        "Offset": 23200000,
+                        "Duration": 8400000
+                    },
+                    {
+                        "Word": "so",
+                        "Offset": 32400000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 35600000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "can",
+                        "Offset": 37600000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "recognise",
+                        "Offset": 40000000,
+                        "Duration": 8000000
+                    },
+                    {
+                        "Word": "my",
+                        "Offset": 48000000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "voice",
+                        "Offset": 51200000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 54800000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 57200000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "future",
+                        "Offset": 58400000,
+                        "Duration": 7600000
+                    }
+                ]
+            },
+            {
+                "Confidence": 0.7643181,
+                "Lexical": "i'll talk for a few seconds so you can recognized my voice in the future",
+                "ITN": "i'll talk for a few seconds so you can recognized my voice in the future",
+                "MaskedITN": "i'll talk for a few seconds so you can recognized my voice in the future",
+                "Display": "i'll talk for a few seconds so you can recognized my voice in the future",
+                "Words": [
+                    {
+                        "Word": "i'll",
+                        "Offset": 7200000,
+                        "Duration": 4800000
+                    },
+                    {
+                        "Word": "talk",
+                        "Offset": 12000000,
+                        "Duration": 4400000
+                    },
+                    {
+                        "Word": "for",
+                        "Offset": 16400000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 19600000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "few",
+                        "Offset": 20000000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "seconds",
+                        "Offset": 23200000,
+                        "Duration": 8400000
+                    },
+                    {
+                        "Word": "so",
+                        "Offset": 32400000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 35600000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "can",
+                        "Offset": 37600000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "recognized",
+                        "Offset": 40000000,
+                        "Duration": 8000000
+                    },
+                    {
+                        "Word": "my",
+                        "Offset": 48000000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "voice",
+                        "Offset": 51200000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 54800000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 57200000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "future",
+                        "Offset": 58400000,
+                        "Duration": 7600000
+                    }
+                ]
+            },
+            {
+                "Confidence": 0.6045783,
+                "Lexical": "i'll talk to a few seconds so you can recognize my voice in the future",
+                "ITN": "i'll talk to a few seconds so you can recognize my voice in the future",
+                "MaskedITN": "i'll talk to a few seconds so you can recognize my voice in the future",
+                "Display": "i'll talk to a few seconds so you can recognize my voice in the future",
+                "Words": [
+                    {
+                        "Word": "i'll",
+                        "Offset": 7200000,
+                        "Duration": 4800000
+                    },
+                    {
+                        "Word": "talk",
+                        "Offset": 12000000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "to",
+                        "Offset": 15600000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 16400000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "few",
+                        "Offset": 16800000,
+                        "Duration": 6400000
+                    },
+                    {
+                        "Word": "seconds",
+                        "Offset": 23200000,
+                        "Duration": 8400000
+                    },
+                    {
+                        "Word": "so",
+                        "Offset": 32400000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 35600000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "can",
+                        "Offset": 37600000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "recognize",
+                        "Offset": 40000000,
+                        "Duration": 8000000
+                    },
+                    {
+                        "Word": "my",
+                        "Offset": 48000000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "voice",
+                        "Offset": 51200000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 54800000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 57200000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "future",
+                        "Offset": 58400000,
+                        "Duration": 7600000
+                    }
+                ]
+            },
+            {
+                "Confidence": 0.5992963,
+                "Lexical": "aisle talk for a few seconds so you can recognize my voice in the future",
+                "ITN": "aisle talk for a few seconds so you can recognize my voice in the future",
+                "MaskedITN": "aisle talk for a few seconds so you can recognize my voice in the future",
+                "Display": "aisle talk for a few seconds so you can recognize my voice in the future",
+                "Words": [
+                    {
+                        "Word": "aisle",
+                        "Offset": 7600000,
+                        "Duration": 4400000
+                    },
+                    {
+                        "Word": "talk",
+                        "Offset": 12000000,
+                        "Duration": 4400000
+                    },
+                    {
+                        "Word": "for",
+                        "Offset": 16400000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 19600000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "few",
+                        "Offset": 20000000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "seconds",
+                        "Offset": 23200000,
+                        "Duration": 8400000
+                    },
+                    {
+                        "Word": "so",
+                        "Offset": 32400000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 35600000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "can",
+                        "Offset": 37600000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "recognize",
+                        "Offset": 40000000,
+                        "Duration": 8000000
+                    },
+                    {
+                        "Word": "my",
+                        "Offset": 48000000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "voice",
+                        "Offset": 51200000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 54800000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 57200000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "future",
+                        "Offset": 58400000,
+                        "Duration": 7600000
+                    }
+                ]
+            }
+        ]
+    }
+]
